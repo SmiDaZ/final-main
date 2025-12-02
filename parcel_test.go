@@ -19,6 +19,7 @@ var (
 )
 
 // getTestParcel возвращает тестовую посылку
+
 func getTestParcel() Parcel {
 	return Parcel{
 		Client:    1000,
